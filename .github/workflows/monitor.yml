@@ -5,7 +5,8 @@ env:
 
 on:
   schedule:
-    - cron: '1 0 * * *'
+    - cron: '15 1 * * *'
+      timezone: 'Europe/Riga'
   workflow_dispatch:
 
 jobs:
